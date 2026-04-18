@@ -132,6 +132,10 @@ This skill is especially strong for:
 - `references/xhs-ad-principles.md` — platform-fit ad logic and投放 thinking
 - `references/creative-matrix.md` — angle matrix for ad/note ideation
 - `references/lead-gen-playbook.md` — lead-generation and conversion handoff patterns
+- `references/note-templates.md` — 爆款标题 / 笔记模板 / CTA 模板
+- `references/industry-templates.md` — AI服务 / 本地商家 / 教育培训 / 高客单服务行业模板
+- `references/landing-and-dm.md` — 落地页与私信承接模板
+- `references/review-template.md` — 投放复盘模板
 - `scripts/xhs_ad_plan_brief.py` — generate a structured Xiaohongshu ad plan brief from raw business info
 
 ## Script usage
